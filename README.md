@@ -82,7 +82,7 @@ I am a passionate **Computer Science student** dedicated to building impactful, 
 
 *   📧 **Email:** [princenelson.aguinaldo@gmail.com](mailto:princenelson.aguinaldo@gmail.com)
 *   💼 **LinkedIn:** [linkedin.com/in/prince-nelson-aguinaldo](https://ph.linkedin.com/in/prince-nelson-aguinaldo-688909242)
-*   🌐 **Portfolio:** *Coming Soon*
+*   🌐 **Portfolio:** [princeaguinaldo.vercel.app](https://princeaguinaldo.vercel.app)
 
 ---
 
